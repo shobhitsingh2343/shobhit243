@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>My Awesome Landing Page</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+ 
+  <header class="header">
+    <div class="container">
+      <h1 class="logo">CODSOFT</h1>
+      <nav class="nav">
+        <a href="#features">Feature</a>
+        <a href="#about">About</a>
+        <a href="#cta">Get Started</a>
+        <a href="#footer">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+
+  <section class="hero">
+    <div class="container hero-content">
+      <h2>Discover the Future of Creativity</h2>
+      <p>Join us to unlock your potential with innovative tools and inspiring ideas. Your journey begins here.</p>
+      <a href="#cta" class="btn-primary">Get Started Now</a>
+    </div>
+  </section>
+
+ 
+  <section id="features" class="features-section">
+    <div class="container">
+      <h3 class="section-title">Amazing Features</h3>
+      <div class="features-grid">
+        <div class="feature-box">
+          <h4>Responsive Design</h4>
+          <p>Our layouts adapt seamlessly to all devices, ensuring a perfect experience everywhere.</p>
+        </div>
+        <div class="feature-box">
+          <h4>User Friendly</h4>
+          <p>Intuitive interfaces that make navigation effortless and enjoyable for users.</p>
+        </div>
+        <div class="feature-box">
+          <h4>Fast Performance</h4>
+          <p>Optimized for speed, our platform guarantees quick load times and smooth interactions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section id="about" class="about-section">
+    <div class="container about-content">
+      <div class="about-text">
+        <h3>About Us</h3>
+        <p>We are passionate creators dedicated to building innovative solutions that empower your ideas. Our team combines expertise, creativity, and a commitment to excellence to deliver top-notch services.</p>
+      </div>
+      <div class="about-image">
+        <img src="ASSETS/089A1795[1].JPG" alt="Team working" />
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="cta" class="cta-section">
+    <div class="container">
+      <h3>Ready to Transform Your Ideas?</h3>
+      <p>Join our community and start creating today. Your success story begins here.</p>
+      <a href="#footer" class="btn-secondary">Contact Us</a>
+    </div>
+  </section>
+
+  
+  <footer id="footer" class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2025 CORSOFT. All rights reserved.</p>
+      <div class="social-icons">
+        <a href="#">Facebook</a>
+        <a href="#">Twitter</a>
+        <a href="#">Instagram</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
